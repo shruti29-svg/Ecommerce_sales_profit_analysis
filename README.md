@@ -8,7 +8,7 @@ The dashboard transforms raw business data into meaningful visual insights, help
 
 ##  Project Objectives
 
-The main objectives of this project are:
+The main objectives of this project are:-
 
 - Analyze overall sales and profit performance.
 - Track sales and profit trends over different years.
