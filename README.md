@@ -1,12 +1,12 @@
 # E-Commerce Sales & Profit Analysis Dashboard
 
-## 📊 Project Overview
+##  Project Overview
 
 The **E-Commerce Sales & Profit Analysis Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI. The project focuses on analyzing e-commerce sales performance, profitability, customer behavior, product performance, and order returns.
 
 The dashboard transforms raw business data into meaningful visual insights, helping users understand sales trends, identify profitable business areas, analyze customer segments, and monitor overall business performance.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 The main objectives of this project are:
 
@@ -18,7 +18,7 @@ The main objectives of this project are:
 - Monitor successful orders and returned orders.
 - Provide interactive insights to support business decision-making.
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - **Microsoft Power BI Desktop** – Dashboard development and data visualization.
 - **Power Query** – Data preparation and transformation.
@@ -26,7 +26,7 @@ The main objectives of this project are:
 - **Excel** – Source data preparation.
 - **Power BI Data Model** – Organizing tables and their relationships.
 
-## 📁 Dataset & Data Model
+##  Dataset & Data Model
 
 The project uses a relational data model consisting of the following five tables:
 
@@ -40,7 +40,7 @@ The project uses a relational data model consisting of the following five tables
 
 These tables are used together to analyze sales, profitability, customer segments, product performance, regional performance, and returns.
 
-## 📈 Dashboard Pages & Features
+##  Dashboard Pages & Features
 
 The Power BI report contains seven pages:
 
@@ -94,7 +94,7 @@ The Power BI report contains seven pages:
 
 This page provides an order-level view of important business information.
 
-## 📌 Key Business Metrics
+##  Key Business Metrics
 
 The dashboard focuses on the following metrics:
 
@@ -106,7 +106,7 @@ The dashboard focuses on the following metrics:
 - **Return Count:** Number of returned orders.
 - **Return Percentage:** Percentage of returned orders.
 
-## 🔍 Key Analysis Areas
+##  Key Analysis Areas
 
 The project provides insights into:
 
@@ -118,7 +118,7 @@ The project provides insights into:
 - Year-wise sales and profit movement.
 - Successful orders and product returns.
 
-## ⚡ Interactive Features
+##  Interactive Features
 
 The dashboard includes:
 
@@ -131,7 +131,7 @@ The dashboard includes:
 
 These features allow users to explore business performance from different perspectives.
 
-## 💡 Business Value
+##  Business Value
 
 This project demonstrates how Power BI can be used to convert raw e-commerce data into actionable business intelligence.
 
@@ -143,7 +143,7 @@ It helps business users:
 - Monitor order success and return metrics.
 - Make informed, data-driven business decisions.
 
-## 🚀 How to Use
+##  How to Use
 
 1. Download or clone this repository.
 2. Download the `.pbix` Power BI report file.
@@ -151,7 +151,7 @@ It helps business users:
 4. Navigate through the different dashboard pages.
 5. Use slicers to explore sales, profit, customer, and product insights.
 
-## 📚 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Cleaning and Data Preparation
 - Data Modeling
@@ -164,13 +164,12 @@ It helps business users:
 - Exploratory Data Analysis
 - Business Performance Analysis
 
-## 👩‍💻 Project Conclusion
+##  Project Conclusion
 
 The E-Commerce Sales & Profit Analysis Dashboard provides an interactive approach to understanding business performance through data visualization and analytics.
 
 By combining sales, profit, customer, product, regional, and return information, the project demonstrates the practical application of Power BI in solving business analysis problems and supporting data-driven decision-making.
 
----
 
 **Project Name:** E-Commerce Sales & Profit Analysis Dashboard  
 **Domain:** E-Commerce / Business Intelligence  
